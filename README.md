@@ -2,7 +2,7 @@
 
 An AI-powered business strategy analyst that reads dense financial PDFs (10-K filings, earnings reports) and answers plain-English questions with **page-cited, grounded answers** — built on a table-aware hybrid RAG (Retrieval-Augmented Generation) pipeline.
 
-> Upload a 10-K. Ask "What's revenue of Tesla in 2025 ? " Get an answer that reads like a CFO wrote it — with the exact page number for every claim.
+> Upload a 10-K. Ask "What's revenue of Tesla in 2024 ? " Get an answer that reads like a CFO wrote it — with the exact page number for every claim.
 
 ## Why this project exists
 
