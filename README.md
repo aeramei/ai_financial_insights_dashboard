@@ -6,7 +6,7 @@ An AI-powered business strategy analyst that reads dense financial PDFs (10-K fi
 
 ## Why this project exists
 
-Finance teams spend hours manually digging through 30–100 page filings to answer questions like *"Why did operating costs spike in Q3?"* Most RAG tutorials skip the hardest part of financial documents entirely: **tables**. Naive PDF-to-text extraction interleaves table cells with surrounding paragraphs and scrambles multi-column data into unusable noise. This project solves that specifically, and enforces a strict rule end-to-end: **every claim must be traceable to an exact source page**, or the system says it doesn't know — it never fabricates figures.
+Finance teams spend hours manually digging through 30–100 page filings to answer questions like *"Why did operating costs spike in Q3?"* Most RAG tutorials skip the hardest part of financial documents entirely: **tables**. Naive PDF-to-text extraction interleaves table cells with surrounding paragraphs and scrambles multi-column data into unusable noise. This project solves that specifically, and enforces a strict rule end-to-end: **every claim must be traceable to an exact source page**, or the system says it doesn't know, it never fabricates figures.
 
 ## How it works
 
